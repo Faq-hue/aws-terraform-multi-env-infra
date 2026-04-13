@@ -1,0 +1,5 @@
+handler = "index.handler"
+runtime = "nodejs18.x"
+filename = "lambda.zip"
+invoke_arn = "arn:aws:lambda:us-east-1:123456789012:function:lambda-function"
+function_name = "lambda_function"

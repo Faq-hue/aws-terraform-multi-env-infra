@@ -1,0 +1,5 @@
+name = "lambda-api"
+environment = "dev"
+invoke_arn = "arn:aws:lambda:us-east-1:123456789012:function:lambda-function"
+lambda_function_name = "lambda-function"
+aws_region = "us-east-1"

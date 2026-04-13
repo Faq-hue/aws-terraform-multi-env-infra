@@ -1,0 +1,7 @@
+aws_region      = "us-east-1"
+name            = "lambda-api"
+environment     = "dev"
+lambda_role_arn = "arn:aws:iam::123456789012:role/iam_role_lambda-api-gateway"
+filename        = "lambda.zip"
+invoke_arn      = "arn:aws:lambda:us-east-1:123456789012:function:lambda-function"
+function_name   = "lambda-function"

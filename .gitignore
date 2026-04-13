@@ -1,0 +1,6 @@
+env/dev/.terraform/
+env/dev/.terraform.lock.hcl
+env/dev/lambda.zip
+*.tfstate
+*.tfstate.*
+crash.log
